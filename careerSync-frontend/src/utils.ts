@@ -20,3 +20,5 @@ export function hueOf(name = ''): number {
   for (const ch of name) h = (h * 31 + ch.charCodeAt(0)) % 360;
   return h;
 }
+
+
