@@ -71,3 +71,5 @@ Signup sends an email confirmation when email confirmation is enabled in Supabas
 ```bash
 npm run build
 ```
+
+
