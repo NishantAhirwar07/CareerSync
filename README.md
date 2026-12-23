@@ -180,11 +180,10 @@ Configure the frontend API base URL to point to your local backend.
 
 ## 👨‍💻 Author
 
-**Raunak**
+**Nishant **
 
 Java Backend Developer | Spring Boot | PostgreSQL
 
-[GitHub Profile](https://github.com/Raunak361)
 
 ---
 
